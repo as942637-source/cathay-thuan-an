@@ -1,0 +1,113 @@
+{
+  "scale": {
+    "branches": 6,
+    "locations": "120+",
+    "locationsYear": 2025,
+    "locationsExact": 124,
+    "provinces": 20,
+    "status": "FACT",
+    "sourceId": "cathay-vn-about"
+  },
+  "branches": [
+    {
+      "id": "hcm",
+      "lon": 106.7,
+      "lat": 10.77,
+      "year": 2007,
+      "hq": true,
+      "side": "left",
+      "name": {
+        "vi": "TP. Hồ Chí Minh",
+        "zh": "胡志明市"
+      },
+      "note": {
+        "vi": "Trụ sở chính · từ 2007",
+        "zh": "總公司 · 2007 年起"
+      }
+    },
+    {
+      "id": "hanoi",
+      "lon": 105.85,
+      "lat": 21.03,
+      "year": 2008,
+      "side": "left",
+      "name": {
+        "vi": "Hà Nội",
+        "zh": "河內"
+      },
+      "note": {
+        "vi": "Chi nhánh · từ 2008",
+        "zh": "分公司 · 2008 年起"
+      }
+    },
+    {
+      "id": "cantho",
+      "lon": 105.77,
+      "lat": 10.03,
+      "year": 2009,
+      "side": "left",
+      "name": {
+        "vi": "Cần Thơ",
+        "zh": "芹苴"
+      },
+      "note": {
+        "vi": "Chi nhánh · từ 2009",
+        "zh": "分公司 · 2009 年起"
+      }
+    },
+    {
+      "id": "danang",
+      "lon": 108.22,
+      "lat": 16.05,
+      "year": 2009,
+      "side": "right",
+      "name": {
+        "vi": "Đà Nẵng",
+        "zh": "峴港"
+      },
+      "note": {
+        "vi": "Chi nhánh · từ 2009",
+        "zh": "分公司 · 2009 年起"
+      }
+    },
+    {
+      "id": "haiphong",
+      "lon": 106.68,
+      "lat": 20.86,
+      "year": 2010,
+      "side": "right",
+      "name": {
+        "vi": "Hải Phòng",
+        "zh": "海防"
+      },
+      "note": {
+        "vi": "Chi nhánh · từ 2010",
+        "zh": "分公司 · 2010 年起"
+      }
+    },
+    {
+      "id": "dongnai",
+      "lon": 106.84,
+      "lat": 10.95,
+      "year": 2010,
+      "side": "right",
+      "name": {
+        "vi": "Đồng Nai",
+        "zh": "同奈"
+      },
+      "note": {
+        "vi": "Chi nhánh · từ 2010",
+        "zh": "分公司 · 2010 年起"
+      }
+    }
+  ],
+  "home": {
+    "id": "thuan-an",
+    "lon": 106.7,
+    "lat": 10.93,
+    "name": {
+      "vi": "Thuận An",
+      "zh": "順安"
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "gap": {
+    "now": 11.7,
+    "nowLabel": {
+      "vi": "Hiện nay (2025)",
+      "zh": "目前（2025）"
+    },
+    "target": 18,
+    "targetLabel": {
+      "vi": "Mục tiêu 2030",
+      "zh": "2030 目標"
+    },
+    "status": "FACT",
+    "sourceId": "baophapluat-117"
+  },
+  "costHeadlines": [
+    {
+      "value": "800–900",
+      "unit": {
+        "vi": "triệu / năm",
+        "zh": "百萬越盾／年"
+      },
+      "label": {
+        "vi": "Một năm thuốc điều trị đích ung thư vú",
+        "zh": "乳癌標靶藥物一年"
+      },
+      "sourceId": "vnexpress-cancer"
+    },
+    {
+      "value": "43",
+      "unit": {
+        "vi": "triệu / lọ",
+        "zh": "百萬越盾／瓶"
+      },
+      "label": {
+        "vi": "Thuốc miễn dịch — 3 lọ mỗi lần truyền",
+        "zh": "免疫藥物——每次輸注 3 瓶"
+      },
+      "sourceId": "tuoitre-bhyt"
+    },
+    {
+      "value": "91,8%",
+      "valueZh": "91.8%",
+      "unit": {
+        "vi": "bệnh nhân",
+        "zh": "病人"
+      },
+      "label": {
+        "vi": "gặp gánh nặng tài chính (nghiên cứu 634 ca ung thư vú)",
+        "zh": "面臨財務負擔（634 位乳癌病人研究）"
+      },
+      "sourceId": "vnexpress-cancer"
+    }
+  ],
+  "costs": [
+    {
+      "item": {
+        "vi": "Miễn dịch + điều trị đích (ung thư thận)",
+        "zh": "免疫＋標靶治療（腎癌）"
+      },
+      "range": {
+        "vi": "≈ 100 triệu / chu kỳ",
+        "zh": "約 1 億越盾／週期"
+      },
+      "status": "FACT",
+      "sourceId": "vnexpress-cancer"
+    },
+    {
+      "item": {
+        "vi": "Trastuzumab (ung thư vú)",
+        "zh": "Trastuzumab（乳癌標靶）"
+      },
+      "range": {
+        "vi": "800 – 900 triệu / năm",
+        "zh": "8–9 億越盾／年"
+      },
+      "status": "FACT",
+      "sourceId": "vnexpress-cancer"
+    },
+    {
+      "item": {
+        "vi": "Pembrolizumab (miễn dịch)",
+        "zh": "Pembrolizumab（免疫）"
+      },
+      "range": {
+        "vi": "> 60 triệu / lọ",
+        "zh": "每瓶逾 6,000 萬越盾"
+      },
+      "status": "FACT",
+      "sourceId": "vnexpress-cancer"
+    },
+    {
+      "item": {
+        "vi": "Thuốc miễn dịch (một ca được đưa tin)",
+        "zh": "免疫藥物（報導案例）"
+      },
+      "range": {
+        "vi": "≈ 43 triệu / lọ × 3 lọ",
+        "zh": "約 4,300 萬越盾 × 3 瓶"
+      },
+      "status": "FACT",
+      "sourceId": "tuoitre-bhyt"
+    },
+    {
+      "item": {
+        "vi": "Phác đồ đa u tủy",
+        "zh": "多發性骨髓瘤療程"
+      },
+      "range": {
+        "vi": "gần 50 triệu / đợt, tự chi trả",
+        "zh": "每療程近 5,000 萬越盾，自費"
+      },
+      "status": "FACT",
+      "sourceId": "hatinh-bhyt"
+    },
+    {
+      "item": {
+        "vi": "Chi phí vượt khả năng chi trả (TB)",
+        "zh": "超出負擔能力之費用（平均）"
+      },
+      "range": {
+        "vi": "≈ 153 triệu (cao nhất 1,36 tỷ)",
+        "zh": "約 1.53 億（最高 13.6 億越盾）"
+      },
+      "status": "FACT",
+      "sourceId": "vnexpress-cancer"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "early",
+      "name": {
+        "vi": "Giai đoạn sớm — phẫu thuật + hóa trị",
+        "zh": "早期——手術＋化療"
+      },
+      "oneTime": [
+        {
+          "amount": 15,
+          "eligible": 0.8
+        },
+        {
+          "amount": 60,
+          "eligible": 0.8
+        },
+        {
+          "amount": 15,
+          "eligible": 0.6
+        }
+      ],
+      "monthly": [
+        {
+          "amount": 15,
+          "eligible": 0.8,
+          "maxMonths": 6
+        }
+      ]
+    },
+    {
+      "id": "targeted",
+      "name": {
+        "vi": "Điều trị đích (≈ 70 triệu/tháng)",
+        "zh": "標靶治療（約每月 7,000 萬）"
+      },
+      "oneTime": [
+        {
+          "amount": 20,
+          "eligible": 0.8
+        }
+      ],
+      "monthly": [
+        {
+          "amount": 70,
+          "eligible": 0.5
+        },
+        {
+          "amount": 3,
+          "eligible": 0.8
+        }
+      ]
+    },
+    {
+      "id": "immuno",
+      "name": {
+        "vi": "Miễn dịch (≈ 185 triệu/tháng)",
+        "zh": "免疫治療（約每月 1.85 億）"
+      },
+      "oneTime": [
+        {
+          "amount": 20,
+          "eligible": 0.8
+        }
+      ],
+      "monthly": [
+        {
+          "amount": 185,
+          "eligible": 0
+        },
+        {
+          "amount": 3,
+          "eligible": 0.8
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "name": {
+        "vi": "Miễn dịch + đích (≈ 145 triệu/tháng)",
+        "zh": "免疫＋標靶（約每月 1.45 億）"
+      },
+      "oneTime": [
+        {
+          "amount": 20,
+          "eligible": 0.8
+        }
+      ],
+      "monthly": [
+        {
+          "amount": 145,
+          "eligible": 0
+        },
+        {
+          "amount": 3,
+          "eligible": 0.8
+        }
+      ]
+    }
+  ],
+  "bhytOptions": [
+    {
+      "id": "none",
+      "rate": 0,
+      "name": {
+        "vi": "Không có BHYT",
+        "zh": "無 BHYT"
+      }
+    },
+    {
+      "id": "r80",
+      "rate": 0.8,
+      "name": {
+        "vi": "BHYT 80%",
+        "zh": "BHYT 80%"
+      }
+    },
+    {
+      "id": "r95",
+      "rate": 0.95,
+      "name": {
+        "vi": "BHYT 95%",
+        "zh": "BHYT 95%"
+      }
+    },
+    {
+      "id": "r100",
+      "rate": 1,
+      "name": {
+        "vi": "BHYT 100%",
+        "zh": "BHYT 100%"
+      }
+    }
+  ]
+}

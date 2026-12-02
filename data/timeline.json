@@ -1,0 +1,119 @@
+[
+  {
+    "year": "1962",
+    "status": "FACT",
+    "sourceId": "cathay-linyuan",
+    "title": {
+      "vi": "Khởi đầu tại Đài Bắc",
+      "zh": "於台北創立"
+    },
+    "text": {
+      "vi": "Cathay Life khai trương ngày 10/9/1962 tại phố Nam Dương, Đài Bắc.",
+      "zh": "1962 年 9 月 10 日於台北南陽街開業。"
+    }
+  },
+  {
+    "year": "1964",
+    "status": "FACT",
+    "sourceId": "cathay-linyuan",
+    "title": {
+      "vi": "Niêm yết, công khai tài chính",
+      "zh": "股票上市，財務公開"
+    },
+    "text": {
+      "vi": "Công ty bảo hiểm tư nhân duy nhất khi đó công khai báo cáo tài chính.",
+      "zh": "當時唯一財務公開的民營保險公司。"
+    }
+  },
+  {
+    "year": "1979",
+    "status": "FACT",
+    "sourceId": "cathay-linyuan",
+    "title": {
+      "vi": "Nhóm doanh nghiệp Lâm Viên",
+      "zh": "霖園集團成形"
+    },
+    "text": {
+      "vi": "Phát triển quanh trục Cathay Life, mở rộng sang xây dựng và y tế.",
+      "zh": "以國泰人壽為核心，跨足營建與醫療。"
+    }
+  },
+  {
+    "year": "1993",
+    "status": "FACT",
+    "sourceId": "cathay-linyuan",
+    "title": {
+      "vi": "Thêm tín thác và phi nhân thọ",
+      "zh": "跨足信託與產險"
+    },
+    "text": {
+      "vi": "Đệ Nhất Tín Thác gia nhập; Đông Thái (phi nhân thọ) ra đời.",
+      "zh": "第一信託加入，東泰產險成立。"
+    }
+  },
+  {
+    "year": "2001",
+    "status": "FACT",
+    "sourceId": "cathay-fhc-intro",
+    "title": {
+      "vi": "Tập đoàn Tài chính Cathay",
+      "zh": "國泰金控成立"
+    },
+    "text": {
+      "vi": "Từ một công ty bảo hiểm thành tập đoàn tài chính với sáu công ty con.",
+      "zh": "從一家壽險公司，成為擁有六家子公司的金控集團。"
+    }
+  },
+  {
+    "year": "2003",
+    "status": "FACT",
+    "sourceId": "cub-history",
+    "title": {
+      "vi": "Cathay United Bank",
+      "zh": "國泰世華銀行誕生"
+    },
+    "text": {
+      "vi": "Ngân hàng Cathay hợp nhất với United World Chinese Commercial Bank.",
+      "zh": "國泰銀行與世華銀行合併。"
+    }
+  },
+  {
+    "year": "2008",
+    "status": "FACT",
+    "sourceId": "cathay-vn-about",
+    "title": {
+      "vi": "Đến Việt Nam",
+      "zh": "進入越南"
+    },
+    "text": {
+      "vi": "Cấp phép 2007, ra mắt 2008 — doanh nghiệp BHNT Đài Loan đầu tiên tại Việt Nam.",
+      "zh": "2007 年取得執照，2008 年開業——首家進入越南的台灣壽險公司。"
+    }
+  },
+  {
+    "year": "2021",
+    "status": "FACT",
+    "sourceId": "ctee-mdrt-2021",
+    "title": {
+      "vi": "Hạng 4 thế giới về MDRT",
+      "zh": "MDRT 人數全球第 4"
+    },
+    "text": {
+      "vi": "2.354 tư vấn viên Cathay Life đạt chuẩn MDRT.",
+      "zh": "國泰人壽 2,354 人入選 MDRT。"
+    }
+  },
+  {
+    "year": "2026",
+    "status": "FACT",
+    "sourceId": "bf-insurance-100",
+    "title": {
+      "vi": "Hạng 28 thương hiệu bảo hiểm toàn cầu",
+      "zh": "全球保險品牌第 28 名"
+    },
+    "text": {
+      "vi": "Và tại Thuận An, một chương mới bắt đầu.",
+      "zh": "而在順安，新的篇章正要開始。"
+    }
+  }
+]

@@ -1,0 +1,229 @@
+{
+  "rankings": [
+    {
+      "value": 28,
+      "prefix": "#",
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "ctee-2026-bf100",
+      "label": {
+        "vi": "Brand Finance Insurance 100",
+        "zh": "Brand Finance 全球保險品牌 100 強"
+      },
+      "detail": {
+        "vi": "Thương hiệu BHNT số 1 Đài Loan trong bảng xếp hạng.",
+        "zh": "穩居台灣壽險業第一。"
+      }
+    },
+    {
+      "value": {
+        "vi": "6,3",
+        "zh": "63"
+      },
+      "prefix": "US$",
+      "suffix": {
+        "vi": " tỷ",
+        "zh": " 億"
+      },
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "bf-pr-2026",
+      "label": {
+        "vi": "Giá trị thương hiệu, +25%",
+        "zh": "品牌價值，年增 25%"
+      }
+    },
+    {
+      "value": 12,
+      "suffix": {
+        "vi": " năm",
+        "zh": " 年"
+      },
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "ctee-2026-bf100",
+      "label": {
+        "vi": "Liên tiếp trong Insurance 100",
+        "zh": "連續入榜 Insurance 100"
+      }
+    },
+    {
+      "value": 10,
+      "prefix": "#",
+      "year": "2025",
+      "status": "FACT",
+      "sourceId": "ctee-2025-bf",
+      "label": {
+        "vi": "Top 10 thương hiệu bảo hiểm mạnh nhất",
+        "zh": "全球十大最強保險品牌"
+      }
+    },
+    {
+      "value": 407,
+      "prefix": "#",
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "ctee-2026-g500",
+      "label": {
+        "vi": "Brand Finance Global 500",
+        "zh": "Brand Finance 全球品牌 500 強"
+      }
+    },
+    {
+      "value": 376,
+      "prefix": "#",
+      "year": "2022",
+      "status": "FACT",
+      "sourceId": "fortune",
+      "label": {
+        "vi": "Fortune Global 500 (Cathay FHC)",
+        "zh": "《財星》全球 500 大（國泰金控）"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": {
+        "vi": "14,34",
+        "zh": "14.34"
+      },
+      "prefix": {
+        "vi": "NT$",
+        "zh": "新台幣"
+      },
+      "suffix": {
+        "vi": " nghìn tỷ",
+        "zh": " 兆"
+      },
+      "year": "2025",
+      "status": "FACT",
+      "sourceId": "cathay-fhc-fin",
+      "label": {
+        "vi": "Tổng tài sản tập đoàn",
+        "zh": "國泰金控總資產"
+      }
+    },
+    {
+      "value": {
+        "vi": "8 triệu+",
+        "zh": "800 萬+"
+      },
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "cathay-life-abouts",
+      "label": {
+        "vi": "Khách hàng Cathay Life",
+        "zh": "國泰人壽客戶"
+      }
+    },
+    {
+      "value": 51797,
+      "year": "2025",
+      "status": "FACT",
+      "sourceId": "cathay-fhc-profile",
+      "label": {
+        "vi": "Nhân viên tập đoàn",
+        "zh": "集團員工"
+      }
+    },
+    {
+      "value": 11,
+      "suffix": {
+        "vi": " thị trường",
+        "zh": " 個市場"
+      },
+      "year": "2026",
+      "status": "FACT",
+      "sourceId": "cathay-fhc-intro",
+      "label": {
+        "vi": "Hiện diện tại châu Á",
+        "zh": "亞洲布局"
+      }
+    }
+  ],
+  "engines": [
+    {
+      "key": "INSURANCE",
+      "title": {
+        "vi": "Bảo hiểm",
+        "zh": "保險"
+      },
+      "text": {
+        "vi": "Cathay Life · Cathay Century",
+        "zh": "國泰人壽 · 國泰產險"
+      }
+    },
+    {
+      "key": "BANKING",
+      "title": {
+        "vi": "Ngân hàng",
+        "zh": "銀行"
+      },
+      "text": {
+        "vi": "Cathay United Bank — có chi nhánh tại TP.HCM",
+        "zh": "國泰世華銀行——設有胡志明市分行"
+      }
+    },
+    {
+      "key": "ASSET MANAGEMENT",
+      "title": {
+        "vi": "Quản lý tài sản",
+        "zh": "資產管理"
+      },
+      "text": {
+        "vi": "Cathay Securities · Cathay SITE · Cathay Venture",
+        "zh": "國泰證券 · 國泰投信 · 國泰創投"
+      }
+    }
+  ],
+  "mdrt": [
+    {
+      "year": "2020",
+      "value": 2031,
+      "status": "FACT",
+      "sourceId": "ctee-mdrt-2021"
+    },
+    {
+      "year": "2021",
+      "value": 2354,
+      "status": "FACT",
+      "sourceId": "ctee-mdrt-2021"
+    },
+    {
+      "year": "2025",
+      "value": 2687,
+      "status": "FACT",
+      "sourceId": "udn-2025"
+    }
+  ],
+  "certs": [
+    {
+      "label": "MDRT",
+      "value": 4,
+      "prefix": "#",
+      "sub": {
+        "vi": "thế giới · 2021",
+        "zh": "全球 · 2021"
+      },
+      "sourceId": "ctee-mdrt-2021"
+    },
+    {
+      "label": "CFP®",
+      "value": 422,
+      "sub": {
+        "vi": "người · 2025",
+        "zh": "人 · 2025"
+      },
+      "sourceId": "udn-2025"
+    },
+    {
+      "label": "AFP",
+      "value": 109,
+      "sub": {
+        "vi": "người · 2025",
+        "zh": "人 · 2025"
+      },
+      "sourceId": "udn-2025"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+[
+  {
+    "id": "office",
+    "title": {
+      "vi": "Thông tin do Văn phòng Thuận An cung cấp",
+      "zh": "順安辦公室提供之資料"
+    },
+    "short": {
+      "vi": "Văn phòng Thuận An",
+      "zh": "順安辦公室"
+    },
+    "url": "",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-linyuan",
+    "title": {
+      "vi": "Cathay Life — 霖園集團 (lịch sử thành lập)",
+      "zh": "國泰人壽——霖園集團"
+    },
+    "short": "Cathay Life",
+    "url": "https://www.cathaylife.com.tw/cathaylife/abouts/lin-yuan",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-life-abouts",
+    "title": {
+      "vi": "Cathay Life — Giới thiệu (số khách hàng)",
+      "zh": "國泰人壽——關於我們"
+    },
+    "short": "Cathay Life",
+    "url": "https://www.cathaylife.com.tw/cathaylife/abouts",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-fhc-intro",
+    "title": {
+      "vi": "Cathay Financial Holdings — Giới thiệu",
+      "zh": "國泰金控——公司簡介"
+    },
+    "short": "Cathay FHC",
+    "url": "https://www.cathayholdings.com/holdings/about/intro",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-fhc-subs",
+    "title": {
+      "vi": "Cathay Financial Holdings — Sơ đồ công ty con",
+      "zh": "國泰金控——子公司"
+    },
+    "short": "Cathay FHC",
+    "url": "https://www.cathayholdings.com/holdings/about/subsidiaries",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-fhc-profile",
+    "title": {
+      "vi": "Cathay FHC — Hồ sơ IR (nhân sự 12/2025)",
+      "zh": "國泰金控——投資人關係簡介"
+    },
+    "short": "Cathay FHC IR",
+    "url": "https://www.cathayholdings.com/holdings/ir/about_us/profile",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-fhc-fin",
+    "title": {
+      "vi": "Cathay FHC — Tóm tắt tài chính FY2025",
+      "zh": "國泰金控——財務摘要"
+    },
+    "short": "Cathay FHC IR",
+    "url": "https://www.cathayholdings.com/holdings/ir/financial_information/financial_summary",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cub-history",
+    "title": {
+      "vi": "Cathay United Bank — Giới thiệu",
+      "zh": "國泰世華銀行——簡介"
+    },
+    "short": "Cathay United Bank",
+    "url": "https://www.cathaybk.com.tw/cathaybk/english/",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-vn-about",
+    "title": {
+      "vi": "Cathay Life Việt Nam — Lịch sử hình thành",
+      "zh": "越南國泰人壽——沿革"
+    },
+    "short": "cathaylife.com.vn",
+    "url": "https://www.cathaylife.com.vn/cathay/about",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "cathay-vn-contact",
+    "title": {
+      "vi": "Cathay Life Việt Nam — Liên hệ / mạng lưới",
+      "zh": "越南國泰人壽——聯絡據點"
+    },
+    "short": "cathaylife.com.vn",
+    "url": "https://www.cathaylife.com.vn/cathay/contact",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "ctee-2026-bf100",
+    "title": {
+      "vi": "Commercial Times 05/06/2026 — Brand Finance Insurance 100 2026",
+      "zh": "工商時報 2026-06-05——Brand Finance 保險品牌 100 強"
+    },
+    "short": {
+      "vi": "Commercial Times",
+      "zh": "工商時報"
+    },
+    "url": "https://www.ctee.com.tw/news/20260605701625-430301",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "bf-pr-2026",
+    "title": {
+      "vi": "Brand Finance — Insurance 100 2026 (thông cáo)",
+      "zh": "Brand Finance——Insurance 100 2026 新聞稿"
+    },
+    "short": "Brand Finance",
+    "url": "https://brandfinance.com/press-releases/china-locks-in-no-2-global-position-as-insurance-100-2026-values-its-brands-at-125-8-billion",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "ctee-2025-bf",
+    "title": {
+      "vi": "Commercial Times 29/04/2025 — Top 10 Strongest Insurance Brands 2025",
+      "zh": "工商時報 2025-04-29——全球十大最強保險品牌"
+    },
+    "short": {
+      "vi": "Commercial Times",
+      "zh": "工商時報"
+    },
+    "url": "https://www.ctee.com.tw/news/20250429701063-430305",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "ctee-2026-g500",
+    "title": {
+      "vi": "Commercial Times 22/01/2026 — Brand Finance Global 500 2026",
+      "zh": "工商時報 2026-01-22——Brand Finance 全球品牌 500 強"
+    },
+    "short": {
+      "vi": "Commercial Times",
+      "zh": "工商時報"
+    },
+    "url": "https://www.ctee.com.tw/news/20260122700345-439901",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "fortune",
+    "title": {
+      "vi": "Fortune — Cathay Financial Holding (Global 500)",
+      "zh": "Fortune——國泰金控（Global 500）"
+    },
+    "short": "Fortune",
+    "url": "https://fortune.com/company/cathay-life-insurance/",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "udn-site-aum",
+    "title": {
+      "vi": "Kinh tế nhật báo — AUM Cathay SITE 09/2026",
+      "zh": "經濟日報——國泰投信規模"
+    },
+    "short": {
+      "vi": "UDN",
+      "zh": "經濟日報"
+    },
+    "url": "https://money.udn.com/money/story/5613/9846297",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "udn-subbrokerage",
+    "title": {
+      "vi": "Kinh tế nhật báo — Cathay Securities 複委託 2025",
+      "zh": "經濟日報——國泰證券複委託"
+    },
+    "short": {
+      "vi": "UDN",
+      "zh": "經濟日報"
+    },
+    "url": "https://money.udn.com/money/story/5607/9282045",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "ctee-atd",
+    "title": {
+      "vi": "Commercial Times 21/05/2026 — ATD BEST Award",
+      "zh": "工商時報 2026-05-21——ATD BEST Award"
+    },
+    "short": {
+      "vi": "Commercial Times",
+      "zh": "工商時報"
+    },
+    "url": "https://www.ctee.com.tw/news/20260521700362-439901",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "ctee-mdrt-2021",
+    "title": {
+      "vi": "Commercial Times 10/09/2021 — MDRT 2020/2021",
+      "zh": "工商時報 2021-09-10——MDRT"
+    },
+    "short": {
+      "vi": "Commercial Times",
+      "zh": "工商時報"
+    },
+    "url": "https://www.ctee.com.tw/news/20210910701059-439901",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "mdrt-2019",
+    "title": {
+      "vi": "Cathay FHC — Tin MDRT 2019 (975 người đăng ký)",
+      "zh": "國泰金控——2019 MDRT 新聞（申請 975 人）"
+    },
+    "short": "Cathay FHC",
+    "url": "https://www.cathayholdings.com/holdings/information-centre/intro/latest-news/detail?news=x9PW7h2IE02bA3CqDgSZ0g",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "udn-2025",
+    "title": {
+      "vi": "UDN 06/01/2026 — MDRT 2025, CFP®, AFP",
+      "zh": "聯合新聞網 2026-01-06——MDRT、CFP®、AFP"
+    },
+    "short": "UDN",
+    "url": "https://udn.com/news/story/7239/9248722",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "press-2015",
+    "title": {
+      "vi": "Báo chí 2014–2015 về đầu tư RCBC và Bank Mayapada (thứ cấp)",
+      "zh": "2014–2015 年有關 RCBC 及 Mayapada 投資之報導（二手）"
+    },
+    "short": {
+      "vi": "Báo chí 2014–2015",
+      "zh": "2014–2015 報導"
+    },
+    "url": "",
+    "accessed": "2026-12-02",
+    "note": {
+      "vi": "Cần đối chiếu báo cáo thường niên mới nhất của Cathay FHC.",
+      "zh": "需以國泰金控最新年報核對。"
+    }
+  },
+  {
+    "id": "vnexpress-cancer",
+    "title": {
+      "vi": "VnExpress 12/09/2026 — Khánh kiệt vì ung thư",
+      "zh": "VnExpress 2026-09-12——因癌症而傾家蕩產"
+    },
+    "short": "VnExpress",
+    "url": "https://vnexpress.net/khanh-kiet-vi-ung-thu-5118563.html",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "tuoitre-bhyt",
+    "title": {
+      "vi": "Tuổi Trẻ 15/05/2026 — Mở rộng phạm vi BHYT",
+      "zh": "Tuổi Trẻ 2026-05-15——擴大 BHYT 給付範圍"
+    },
+    "short": "Tuổi Trẻ",
+    "url": "https://tuoitre.vn/mo-rong-pham-vi-bao-hiem-y-te-them-nhieu-thuoc-dich-vu-duoc-quy-chi-tra-20260514223748431.htm",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "hatinh-bhyt",
+    "title": {
+      "vi": "Cổng TTĐT Hà Tĩnh 05/06/2026 — BHYT với thuốc ung thư chi phí cao",
+      "zh": "河靜省入口網 2026-06-05——高價癌症藥物與 BHYT"
+    },
+    "short": "hatinh.gov.vn",
+    "url": "https://hatinh.gov.vn/vi/page/du-lich/bai-viet/bo-y-te-thong-tin-ve-bhyt-voi-thuoc-ung-thu-chi-phi-cao",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "vcci-bhyt",
+    "title": {
+      "vi": "VCCI 22/10/2025 — Các mức hưởng BHYT theo Luật 51/2024/QH15",
+      "zh": "VCCI 2025-10-22——51/2024/QH15 號法 BHYT 給付等級"
+    },
+    "short": "VCCI",
+    "url": "https://vcci.com.vn/en/news/cac-muc-huong-bhyt-theo-quy-dinh-moi",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "gso-income",
+    "title": {
+      "vi": "Đại biểu Nhân dân 13/07/2026 — Thu nhập bình quân 6 triệu đồng/người/tháng (KSMS 2025)",
+      "zh": "Đại biểu Nhân dân 2026-07-13——人均月收入 600 萬越盾（2025 生活水準調查）"
+    },
+    "short": {
+      "vi": "TCTK / ĐBND",
+      "zh": "越南統計局"
+    },
+    "url": "https://daibieunhandan.vn/thu-nhap-binh-quan-cua-nguoi-viet-dat-6-trieu-dong-thang-10423417.html",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "baophapluat-117",
+    "title": {
+      "vi": "Báo Pháp luật 25/08/2025 — 11,7% dân số có BHNT; SGGP 07/08/2025 — ~11% cuối 2024; QĐ 07/QĐ-TTg",
+      "zh": "Báo Pháp luật 2025-08-25——11.7% 人口持有壽險；SGGP；07/QĐ-TTg 號決定"
+    },
+    "short": {
+      "vi": "Báo Pháp luật / SGGP",
+      "zh": "Báo Pháp luật / SGGP"
+    },
+    "url": "https://baophapluat.vn/chi-11-7-dan-so-co-bao-hiem-nhan-tho-minh-bach-phap-ly-de-xoa-khoang-trong-an-sinh.html",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "swissre-sigma",
+    "title": {
+      "vi": "Swiss Re Institute — sigma 2/2026 World insurance (dữ liệu từng nước cần trích xuất)",
+      "zh": "Swiss Re Institute——sigma 2/2026（各國數據待取得）"
+    },
+    "short": "Swiss Re sigma",
+    "url": "https://www.swissre.com/institute/research/sigma-research/sigma-2026-07-world-insurance.html",
+    "accessed": "2026-12-02"
+  },
+  {
+    "id": "geo",
+    "title": {
+      "vi": "Bản đồ: geoBoundaries VNM ADM0 (CC BY 4.0)",
+      "zh": "地圖：geoBoundaries VNM ADM0（CC BY 4.0）"
+    },
+    "short": "geoBoundaries",
+    "url": "https://www.geoboundaries.org/",
+    "accessed": "2026-12-02"
+  }
+]
