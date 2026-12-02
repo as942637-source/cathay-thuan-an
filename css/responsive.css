@@ -204,3 +204,4 @@
   .map-final { padding: 10px 14px; }
   .map-final .display, .map-final p { font-size: 18px; line-height: 1.35; }
 }
+@media (max-width: 900px) { .scroll-cue { display: none; } }
