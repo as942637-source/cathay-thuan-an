@@ -137,10 +137,6 @@
       $('pt-pay').value = cfg.defaultTeamPayVND / 1e6;
       ['pt-n', 'pt-pay'].forEach(id => $(id).addEventListener('input', ptRender));
     }
-    $('pt-confirm').innerHTML = ['period', 'conditions', 'allocation', 'cap'].map(k => {
-      const v = L(cfg[k]);
-      return `<li><span>${t('pt.' + k)}</span><b class="${v ? '' : 'tbc'}">${v || t('pt.tbc')}</b></li>`;
-    }).join('');
     ptRender();
   }
 
