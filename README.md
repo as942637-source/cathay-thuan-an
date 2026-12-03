@@ -3,12 +3,51 @@
 Cùng nhau kiến tạo tương lai, lan tỏa giá trị bảo vệ. · 一起創造未來，傳遞保障的價值。
 
 Cinematic, bilingual (Tiếng Việt default / 繁體中文) scrollytelling recruitment site for the Cathay Life Thuận An office.
-Static site: plain HTML + CSS + JavaScript, **no build step, no framework, no npm install, zero third-party JS**.
+Static site: plain HTML + CSS + JavaScript, **no build step, no framework, no npm install, zero third-party JS** (the optional AI recruitment module in §0 is a separate Node service).
 
 > Đây là trang tuyển dụng của Văn phòng Thuận An, **không phải** website chính thức của Cathay Life Việt Nam.
 > The disclaimer appears in the hero, the footer and the structured data. Keep it.
 
 Version 2 (visual redesign, 2026-12-02). The v1 files are kept in `../_v1-backup/`.
+
+---
+
+## 0. Cathay Career AI: recruitment assistant + dashboard (new, 2026-12)
+
+An independent module added **next to** the site. The static site itself is unchanged and still needs no build.
+
+| | |
+|---|---|
+| Chat widget | `widget/`. A floating "Trợ lý tuyển dụng" on the site with consent screen, chat in vi / 繁中 / EN, interview requests, and download / withdraw / delete my data. It hides itself when the API isn't running. |
+| AI recruiter | Claude, with an offline scripted mode when no key is set. Answers only from **approved** knowledge, never promises income or promotion, hands off to Allen on request. |
+| Channels | Website (live), Zalo OA and Messenger (webhooks ready, sandbox until credentials are added), TikTok (sandbox), Threads (publishing). |
+| Dashboard | `/admin/`: candidates pipeline (Kanban), conversations with human takeover, interviews, training/exam, campaigns, knowledge base approval, automation rules, analytics, settings. |
+| Data | PostgreSQL (Supabase) or embedded PGlite; consent records, audit log, retention jobs (Law 91/2025/QH15). |
+
+```bash
+npm ci
+npm run dev            # API + site on http://localhost:8787 (PGlite in .data/, scripted AI)
+npm run dev:admin      # dashboard dev server (or `npm run build` and open /admin/)
+npm test               # Playwright end-to-end tests (fresh database, mock AI, sandbox channels)
+npm run test:unit
+```
+
+The first admin is created from `ADMIN_EMAIL` / `ADMIN_PASSWORD`, or with `npm run admin:create -- --email … --name Allen`.
+
+Documentation (`docs/`):
+
+| File | Contents |
+|---|---|
+| [PHASE1_PLAN.md](docs/PHASE1_PLAN.md) | Deliverables A–J: what is built, what needs Allen's keys or approvals, costs, next phases |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Diagram, message lifecycle, Architecture Decision Records |
+| [DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) | Database schema |
+| [API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md) | API reference |
+| [AI_AGENT_SPEC.md](docs/AI_AGENT_SPEC.md) | AI agent specification |
+| [CHANNEL_INTEGRATION.md](docs/CHANNEL_INTEGRATION.md) | Channel setup |
+| [SECURITY.md](docs/SECURITY.md) | Privacy and security, with a go-live checklist |
+| [DEPLOYMENT.md](docs/DEPLOYMENT.md) | Deployment |
+| [ENVIRONMENT_VARIABLES.md](docs/ENVIRONMENT_VARIABLES.md) | Environment variables (template: [.env.example](.env.example)) |
+| [TEST_REPORT.md](docs/TEST_REPORT.md) | Test report |
 
 ---
 

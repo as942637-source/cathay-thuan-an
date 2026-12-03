@@ -3,3 +3,9 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+.data/
+.env
+admin/dist/
+server/dist/
+test-results/
+playwright-report/

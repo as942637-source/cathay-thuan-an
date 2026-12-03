@@ -17,3 +17,17 @@
 | 14 | Compliance review | whole site | Ask Cathay Life Vietnam marketing/compliance whether an office recruitment site may use the brand name, figures and the income illustrations | — |
 
 Removed in v2: the three archive placeholder frames (deleted at the office's request) and the Allen 2016 photo item (photo supplied).
+
+## Cathay Career AI (recruitment assistant) — waiting for Allen
+
+| # | Item | What is needed | Where |
+|---|---|---|---|
+| A1 | **Official policy texts** | Written, approved wording for commission, renewal commission, part-time team rewards, ranks, promotion, interview process. Until approved the AI answers "Allen will confirm". | Dashboard → Knowledge base (documents marked *pending review*) |
+| A2 | Privacy notice controller details | Legal entity / responsible person and contact address for data requests; confirm retention periods (12 months, 30 days after withdrawal) | `privacy.html`, `RETENTION_DAYS` |
+| A3 | Cross-border transfer impact assessment | File with A05 within 60 days of using the Claude API on real candidates (Law 91/2025, Decree 356/2025) | docs/SECURITY.md §4 |
+| A4 | Hosting accounts | Supabase project (Singapore), app host (Render/Railway/Fly or VPS), domain | docs/DEPLOYMENT.md |
+| A5 | Anthropic API key + model choice | Opus 5.5 (default) / Sonnet 5.5 / Haiku 5.5 — see cost table | `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL` |
+| A6 | Zalo OA | Verified OA on a package with OpenAPI, app credentials, tokens; Allen's own Zalo user id for notifications | docs/CHANNEL_INTEGRATION.md |
+| A7 | Facebook Page + Meta App Review | `pages_messaging`; optionally Human Agent | docs/CHANNEL_INTEGRATION.md |
+| A8 | Interview schedule & location | Days, times and address text (vi/zh/en) | Dashboard → Settings |
+| A9 | Not built yet (Phase 2) | Zalo access-token auto-refresh (token lasts ~25 h; renew manually until then), embedding search, calendar sync | — |
