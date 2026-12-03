@@ -143,6 +143,27 @@ mdrt: [
   { year: '2021', value: 2354, status: 'FACT', sourceId: 'ctee-mdrt-2021' },
   { year: '2025', value: 2687, status: 'FACT', sourceId: 'udn-2025' }
 ],
+/* ---------------- LICENCE EXAM — "everyone takes it" (social proof) ----------------
+   Public figures from the Ministry of Finance (Cục Quản lý, giám sát bảo hiểm).
+   The Cathay Vietnam monthly figure comes from an internal slide → PENDING until the
+   office confirms the month and that it may be published. */
+examMarket: {
+  month: { value: 14891, label: { vi: 'lượt thí sinh thi chứng chỉ đại lý bảo hiểm trong một tháng', zh: '人次在一個月內參加保險代理人證照考試' }, period: { vi: 'Tháng 5/2025 · toàn Việt Nam', zh: '2025 年 5 月 · 越南全國' }, status: 'FACT', sourceId: 'mof-bulletin-2025-05' },
+  stats: [
+    { value: 15362, label: { vi: 'lượt thí sinh · tháng 4/2025', zh: '人次 · 2025 年 4 月' }, status: 'FACT', sourceId: 'mof-bulletin-2025-05' },
+    { value: 11080, label: { vi: 'lượt thi chứng chỉ bảo hiểm nhân thọ cơ bản · tháng 5/2025', zh: '人次考壽險基本證照 · 2025 年 5 月' }, status: 'FACT', sourceId: 'mof-bulletin-2025-05' },
+    { value: 141077, label: { vi: 'người thi đỗ trong năm 2024 (trên 243.471 lượt thi)', zh: '人於 2024 年考取證照（共 243,471 人次應考）' }, status: 'FACT', sourceId: 'tnck-2024-exams' }
+  ],
+  cathay: { value: 240, label: { vi: 'người Cathay Life Việt Nam thi đỗ mỗi tháng', zh: '位越南國泰人壽夥伴每月考取證照' }, status: 'PENDING', sourceId: 'office' },
+  steps: [
+    { vi: 'Tham gia khóa đào tạo bắt buộc', zh: '完成規定的培訓課程' },
+    { vi: 'Công ty đăng ký kỳ thi cho bạn', zh: '由公司為你報名考試' },
+    { vi: 'Thi trắc nghiệm — đạt từ 75% số câu', zh: '選擇題考試，答對 75% 以上即通過' },
+    { vi: 'Chứng chỉ cấp trong 3 ngày làm việc', zh: '3 個工作天內核發證照' }
+  ],
+  stepsSourceId: 'tt69-85-exam'
+},
+
 certs: [
   { label: 'MDRT', value: 4, prefix: '#', sub: { vi: 'thế giới · 2021', zh: '全球 · 2021' }, sourceId: 'ctee-mdrt-2021' },
   { label: 'CFP®', value: 422, sub: { vi: 'người · 2025', zh: '人 · 2025' }, sourceId: 'udn-2025' },
@@ -222,6 +243,9 @@ stories: [
 
 /* ---------------- SOURCES (accessed 2026-12-02 unless noted) ---------------- */
 sources: [
+  { id: 'mof-bulletin-2025-05', title: { vi: 'Bộ Tài chính (Viện Phát triển bảo hiểm) — Bản tin thị trường bảo hiểm số 05 (158), 30/5/2025: số kỳ thi và lượt thí sinh thi chứng chỉ đại lý tháng 4 và 5/2025', zh: '越南財政部（保險發展研究院）——保險市場簡報第 05（158）期，2025-05-30：2025 年 4、5 月代理人證照考試場次與人次' }, short: { vi: 'Bộ Tài chính', zh: '越南財政部' }, url: 'https://www.mof.gov.vn/api/mediafile/media-article/69246c01-a32b-4283-a197-1708225a26e8/d520be60-6925-4805-a6b2-09bf4b56fe7d.pdf', accessed: '2026-12-03' },
+  { id: 'tnck-2024-exams', title: { vi: 'Tin nhanh Chứng khoán — "Bảo hiểm nhân thọ vẫn lo chuyện đại lý" (số liệu thi năm 2024 của Cục Quản lý, giám sát bảo hiểm)', zh: 'Tin nhanh Chứng khoán——〈壽險仍憂業務員問題〉（引越南保險監理局 2024 年考試數據）' }, short: 'Tin nhanh Chứng khoán', url: 'https://www.tinnhanhchungkhoan.vn/bao-hiem-nhan-tho-van-lo-chuyen-dai-ly-post363490.html', accessed: '2026-12-03' },
+  { id: 'tt69-85-exam', title: { vi: 'Thông tư 69/2022/TT-BTC, sửa đổi bởi Thông tư 85/2024/TT-BTC — thi và cấp chứng chỉ đại lý bảo hiểm', zh: '第 69/2022/TT-BTC 號通知（經第 85/2024/TT-BTC 號修正）——保險代理人證照考試與核發' }, short: { vi: 'Thông tư 69/2022, 85/2024', zh: '第 69/2022、85/2024 號通知' }, url: 'https://luatvietnam.vn/bao-hiem/quy-dinh-ve-to-chuc-thi-chung-chi-dai-ly-bao-hiem-563-100562-article.html', accessed: '2026-12-03' },
   { id: 'office', title: { vi: 'Thông tin do Văn phòng Thuận An cung cấp', zh: '順安辦公室提供之資料' }, short: { vi: 'Văn phòng Thuận An', zh: '順安辦公室' }, url: '', accessed: '2026-12-02' },
   { id: 'cathay-linyuan', title: { vi: 'Cathay Life — 霖園集團 (lịch sử thành lập)', zh: '國泰人壽——霖園集團' }, short: 'Cathay Life', url: 'https://www.cathaylife.com.tw/cathaylife/abouts/lin-yuan', accessed: '2026-12-02' },
   { id: 'cathay-life-abouts', title: { vi: 'Cathay Life — Giới thiệu (số khách hàng)', zh: '國泰人壽——關於我們' }, short: 'Cathay Life', url: 'https://www.cathaylife.com.tw/cathaylife/abouts', accessed: '2026-12-02' },

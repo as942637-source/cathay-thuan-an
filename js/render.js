@@ -61,6 +61,27 @@
     $('certs').innerHTML = DATA.certs.map(c => `<li><b>${c.prefix || ''}<span data-count="${c.value}">${fmtNum(c.value)}</span></b><span>${c.label} · ${L(c.sub)}</span></li>`).join('');
   };
 
+  /* licence exam: "everyone takes it" */
+  R.exam = () => {
+    const E = DATA.examMarket;
+    if (!E || !$('exam-month')) return;
+    const m = E.month;
+    const big = $('exam-month'); big.dataset.count = m.value; big.textContent = fmtNum(m.value);
+    $('exam-month-label').textContent = L(m.label);
+    $('exam-month-period').innerHTML = `${L(m.period)} · ${src(m.sourceId)}`;
+    const items = E.stats.filter(x => x.status !== 'PENDING');
+    if (E.cathay && E.cathay.status !== 'PENDING') items.push(E.cathay);
+    $('exam-stats').innerHTML = items.map(x => `<li data-reveal><b data-count="${x.value}">${fmtNum(x.value)}</b><span>${L(x.label)}</span>${src(x.sourceId)}</li>`).join('');
+    $('exam-steps').innerHTML = E.steps.map((st, i) => `<li><b>0${i + 1}</b><span>${L(st)}</span></li>`).join('') +
+      `<li class="exam-steps-src">${src(E.stepsSourceId)}</li>`;
+    // one dot ≈ 100 candidates; the gold dot is the reader
+    const n = Math.round(m.value / 100);
+    const you = Math.floor(n * 0.62);
+    let dots = '';
+    for (let i = 0; i < n; i++) dots += i === you ? `<i class="you" style="--i:${i}"><em>${t('exam.you')}</em></i>` : `<i style="--i:${i}"></i>`;
+    $('exam-dots').innerHTML = dots;
+  };
+
   /* ladders */
   let picked = { kind: 'sales', i: 0 };
   R.ladder = () => {
@@ -138,6 +159,6 @@
     $('src-list').innerHTML = DATA.sources.map(s => `<li id="src-${s.id}"><div>${L(s.title)}${s.url ? `<br><a href="${s.url}" target="_blank" rel="noopener">${s.url}</a>` : ''}<small>${t('src.accessed')}: ${s.accessed}${s.note ? ' · ' + L(s.note) : ''}</small></div></li>`).join('');
   };
 
-  R.all = () => { R.timeline(); R.rankings(); R.stats(); R.engines(); R.costs(); R.gap(); R.growth(); R.ladder(); R.allen(); R.stories(); R.zalo(); R.sources(); };
+  R.all = () => { R.timeline(); R.rankings(); R.stats(); R.engines(); R.costs(); R.gap(); R.growth(); R.exam(); R.ladder(); R.allen(); R.stories(); R.zalo(); R.sources(); };
   window.Render = R;
 })();

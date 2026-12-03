@@ -1,5 +1,41 @@
 [
   {
+    "id": "mof-bulletin-2025-05",
+    "title": {
+      "vi": "Bộ Tài chính (Viện Phát triển bảo hiểm) — Bản tin thị trường bảo hiểm số 05 (158), 30/5/2025: số kỳ thi và lượt thí sinh thi chứng chỉ đại lý tháng 4 và 5/2025",
+      "zh": "越南財政部（保險發展研究院）——保險市場簡報第 05（158）期，2025-05-30：2025 年 4、5 月代理人證照考試場次與人次"
+    },
+    "short": {
+      "vi": "Bộ Tài chính",
+      "zh": "越南財政部"
+    },
+    "url": "https://www.mof.gov.vn/api/mediafile/media-article/69246c01-a32b-4283-a197-1708225a26e8/d520be60-6925-4805-a6b2-09bf4b56fe7d.pdf",
+    "accessed": "2026-12-03"
+  },
+  {
+    "id": "tnck-2024-exams",
+    "title": {
+      "vi": "Tin nhanh Chứng khoán — \"Bảo hiểm nhân thọ vẫn lo chuyện đại lý\" (số liệu thi năm 2024 của Cục Quản lý, giám sát bảo hiểm)",
+      "zh": "Tin nhanh Chứng khoán——〈壽險仍憂業務員問題〉（引越南保險監理局 2024 年考試數據）"
+    },
+    "short": "Tin nhanh Chứng khoán",
+    "url": "https://www.tinnhanhchungkhoan.vn/bao-hiem-nhan-tho-van-lo-chuyen-dai-ly-post363490.html",
+    "accessed": "2026-12-03"
+  },
+  {
+    "id": "tt69-85-exam",
+    "title": {
+      "vi": "Thông tư 69/2022/TT-BTC, sửa đổi bởi Thông tư 85/2024/TT-BTC — thi và cấp chứng chỉ đại lý bảo hiểm",
+      "zh": "第 69/2022/TT-BTC 號通知（經第 85/2024/TT-BTC 號修正）——保險代理人證照考試與核發"
+    },
+    "short": {
+      "vi": "Thông tư 69/2022, 85/2024",
+      "zh": "第 69/2022、85/2024 號通知"
+    },
+    "url": "https://luatvietnam.vn/bao-hiem/quy-dinh-ve-to-chuc-thi-chung-chi-dai-ly-bao-hiem-563-100562-article.html",
+    "accessed": "2026-12-03"
+  },
+  {
     "id": "office",
     "title": {
       "vi": "Thông tin do Văn phòng Thuận An cung cấp",
