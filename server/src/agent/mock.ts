@@ -99,6 +99,14 @@ export async function runMockAgent(env: ToolEnv, history: Message[], userText: s
   let intent = "chat";
   const isQuestion = RE.question.test(f);
 
+  // 0) A name stated explicitly anywhere ("tên tôi là …", "my name is …", "我叫…") is recorded even out of order.
+  const named = userText.match(/(?:tên (?:mình|tôi|em) là|(?:mình|tôi|em) tên(?: là)?|my name is|我叫)\s*([^\d,.;!?\n，。]{2,40})/i);
+  const c0 = await getCandidate(env.ctx.db, env.candidateId);
+  if (named && c0 && !c0.full_name) {
+    const n = cleanName(named[1]);
+    if (n) await runTool(env, "update_candidate_profile", { full_name: n });
+  }
+
   // 1) Answer to the question we asked last time.
   const strongIntent = [RE.fullTime, RE.partTime, RE.interview, RE.guarantee, RE.eligibility, RE.notInterested].some((re) => re.test(f));
   if (lastIntent.startsWith("ask:") && !strongIntent && !(isQuestion && !/^(co|khong|yes|no|是|否|有|沒有)\b/.test(f))) {

@@ -122,7 +122,7 @@ The calculation assumes a reply turn of about 3 model calls (tool use), about 9k
 
 | Phase | Scope | Exit criteria |
 |---|---|---|
-| **1: Foundation (done)** | Everything in rows 1–10, mock mode, docs, automated tests | 50 automated tests green; nothing pretends to be connected |
+| **1: Foundation (done)** | Everything in rows 1–10, mock mode, docs, automated tests | 44 end-to-end + 8 unit tests green; nothing pretends to be connected |
 | **1b: Go-live on the website** | Deploy (Supabase + host + domain); Allen approves KB documents and adds official policy texts; set the interview schedule; add the Claude key; legal checklist in SECURITY §4 | Allen completes 10 test conversations in vi and zh; the A05 dossier is prepared |
 | **2: Channels** | Zalo OA (+ token auto-refresh), Messenger after App Review; campaign links for TikTok / Threads content | Real message round-trip per channel; delivery statuses show `sent` |
 | **3: Optimise** | Embedding retrieval if the KB grows; Google Calendar sync for confirmed interviews; office-staff accounts; Langfuse tracing (self-hosted) if needed | Funnel conversion and knowledge-gap rate reviewed monthly |
