@@ -15,5 +15,6 @@
 | 12 | **Photo rights** | all | Consent of recognisable adults, **including the second person in the 2016 photo**; written consent from the shelter for children's images (or blur); licence for `career-portrait.jpg` | — |
 | 13 | Final domain | SEO | Absolute canonical / og:image URLs, sitemap.xml, robots.txt | `index.html` |
 | 14 | Compliance review | whole site | Ask Cathay Life Vietnam marketing/compliance whether an office recruitment site may use the brand name, figures and the income illustrations | — |
+| 15 | **Licence-exam figures** | Licence exam ("Bạn không đi một mình") | (a) Check the page's figures against the Ministry of Finance PDF (May 2025 bulletin). Newer months can replace them if the Ministry has published them. (b) If the office wants to show "Cathay ~240 people pass per month": the month, the source, and permission to publish | `js/data.js → examMarket` (set `cathay.status` to `'FACT'` and add a source) |
 
 Removed in v2: the three archive placeholder frames (deleted at the office's request) and the Allen 2016 photo item (photo supplied).

@@ -114,6 +114,12 @@
   document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-lightbox]')) { e.preventDefault(); openLightbox(e.target); } });
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 
+  /* ---------- licence-exam CTA: open the chat assistant when it is available, else go to Join ---------- */
+  const examCta = $('#exam-cta');
+  if (examCta) examCta.addEventListener('click', e => {
+    if (window.CathayChat && document.getElementById('cathay-chat') && document.getElementById('cathay-chat').style.display !== 'none') { e.preventDefault(); window.CathayChat.open(); }
+  });
+
   /* ---------- sources ---------- */
   const sm = $('#sources-modal');
   $('#open-sources').addEventListener('click', () => sm.showModal && sm.showModal());
