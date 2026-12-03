@@ -70,7 +70,6 @@
     $('exam-month-label').textContent = L(m.label);
     $('exam-month-period').innerHTML = `${L(m.period)} · ${src(m.sourceId)}`;
     const items = E.stats.filter(x => x.status !== 'PENDING');
-    if (E.cathay && E.cathay.status !== 'PENDING') items.push(E.cathay);
     $('exam-stats').innerHTML = items.map(x => `<li data-reveal><b data-count="${x.value}">${fmtNum(x.value)}</b><span>${L(x.label)}</span>${src(x.sourceId)}</li>`).join('');
     $('exam-steps').innerHTML = E.steps.map((st, i) => `<li><b>0${i + 1}</b><span>${L(st)}</span></li>`).join('') +
       `<li class="exam-steps-src">${src(E.stepsSourceId)}</li>`;
