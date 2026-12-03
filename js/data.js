@@ -154,7 +154,6 @@ examMarket: {
     { value: 11080, label: { vi: 'lượt thi chứng chỉ bảo hiểm nhân thọ cơ bản · tháng 5/2025', zh: '人次考壽險基本證照 · 2025 年 5 月' }, status: 'FACT', sourceId: 'mof-bulletin-2025-05' },
     { value: 141077, label: { vi: 'người thi đỗ trong năm 2024 (trên 243.471 lượt thi)', zh: '人於 2024 年考取證照（共 243,471 人次應考）' }, status: 'FACT', sourceId: 'tnck-2024-exams' }
   ],
-  cathay: { value: 240, label: { vi: 'người Cathay Life Việt Nam thi đỗ mỗi tháng', zh: '位越南國泰人壽夥伴每月考取證照' }, status: 'PENDING', sourceId: 'office' },
   steps: [
     { vi: 'Tham gia khóa đào tạo bắt buộc', zh: '完成規定的培訓課程' },
     { vi: 'Công ty đăng ký kỳ thi cho bạn', zh: '由公司為你報名考試' },
