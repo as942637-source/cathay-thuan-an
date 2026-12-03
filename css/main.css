@@ -584,12 +584,7 @@ input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border: 0; bord
 .pt-link { position: absolute; left: 22%; right: 22%; top: 34%; width: 56%; height: 120px; overflow: visible; }
 .pt-link path { fill: none; stroke: var(--gold); stroke-width: 2; stroke-dasharray: 2 10; stroke-linecap: round; vector-effect: non-scaling-stroke; animation: flow 1.2s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -24; } }
-.pt-confirm { margin-top: 60px; padding: 28px 30px; border: 1px solid rgba(201,170,112,.3); }
-.pt-confirm h4 { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
-.pt-confirm ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
-.pt-confirm li span { display: block; font-size: 12px; opacity: .55; }
-.pt-confirm li b { font-weight: 400; font-size: 15px; }
-.pt-confirm li b.tbc { font-style: italic; opacity: .6; }
+.pt-note { margin-top: 48px; }
 
 /* =========================================================
    08 FLEX

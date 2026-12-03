@@ -112,7 +112,6 @@
   .renewal-chart { height: 300px; }
   .pt-visual { min-height: 360px; }
   .pt-col .pt-bar { height: 220px; width: 76px; }
-  .pt-confirm ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .diptych { grid-template-columns: minmax(0, 1fr); }
   .dip { min-height: 340px; }
