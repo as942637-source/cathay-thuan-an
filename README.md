@@ -45,12 +45,16 @@ cathay-thuan-an-recruitment/
 ├─ js/render.js            renders data.js into the page; Allen horizontal camera
 ├─ js/calculator.js        medical-cost simulator
 ├─ js/main.js              boot, language switch, menu, compare slider, lightbox, sources dialog
+├─ js/soundtrack-scenes.js ← music scenes (which part of the page, mood, volume, fades) + track rights record
+├─ js/soundtrack.js        cinematic soundtrack: original scores synthesised with Web Audio, crossfade engine, controls
+├─ css/soundtrack.css      music control + first-visit choice card
 ├─ assets/images/          photos (see §5)
 ├─ data/*.json             exports of js/data.js (node tools/export-data.js)
 ├─ tools/serve.js          zero-dependency local server
 ├─ tools/e2e.js            headless Chrome/Edge test over the DevTools Protocol (nothing to install)
 ├─ tools/build-map.js      regenerates js/map-shape.js from a GeoJSON
 ├─ tools/export-data.js    writes data/*.json
+├─ tools/soundtrack-test.js music system test (Playwright): 36 checks, see docs/SOUNDTRACK.md
 └─ RESEARCH.md · SOURCES.md · PENDING.md · TEST-REPORT.md
 ```
 
@@ -127,9 +131,11 @@ The calculator is labelled *Ví dụ minh họa / 示意範例* and "not guarant
 * Compare slider: mouse / touch / pen (Pointer Events) and ← → Home End; vertical swipes still scroll the page.
 * Keyboard: skip link, focus rings, dialogs close with Esc.
 * Canvases cap DPR at 2 and pause when off-screen (IntersectionObserver).
+* Soundtrack: silent until the visitor chooses "sound on"; can be switched off at any time (bottom-right); the choice lasts for the browsing session only. Details, scene list and how to change the music: [docs/SOUNDTRACK.md](docs/SOUNDTRACK.md).
 
 ## 10. Credits & licences
 
 * Vietnam outline: geoBoundaries (wmgeolab), CC BY 4.0 — simplified by `tools/build-map.js`.
 * Fonts: Cormorant Garamond, Be Vietnam Pro, Noto Serif TC, Noto Sans TC (Google Fonts, SIL OFL).
 * All code: written for this project, no third-party JS.
+* Music: original compositions for this site, synthesised in the browser (no recordings, samples or third-party music). Rights record in `js/soundtrack-scenes.js`.
