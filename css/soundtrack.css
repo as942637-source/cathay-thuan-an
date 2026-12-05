@@ -23,6 +23,10 @@
 .snd-reduced.is-playing .snd-eq i:nth-child(1) { height: 6px; } .snd-reduced.is-playing .snd-eq i:nth-child(2) { height: 12px; }
 .snd-reduced.is-playing .snd-eq i:nth-child(3) { height: 9px; } .snd-reduced.is-playing .snd-eq i:nth-child(4) { height: 5px; }
 .snd:not(.is-playing) .snd-btn .snd-eq { color: rgba(230,207,155,.55); }
+/* waiting for the first tap: a gentle glow so the visitor notices */
+.snd.is-waiting .snd-btn { animation: snd-glow 2.4s ease-in-out infinite; }
+@keyframes snd-glow { 0%, 100% { box-shadow: 0 6px 22px rgba(0,0,0,.25), 0 0 0 0 rgba(201,170,112,.0); } 50% { box-shadow: 0 6px 22px rgba(0,0,0,.25), 0 0 0 6px rgba(201,170,112,.22); } }
+.snd-reduced.is-waiting .snd-btn { animation: none; border-color: var(--gold); }
 
 .snd-panel { width: 272px; padding: 18px 18px 14px; background: rgba(5,32,28,.96); border: 1px solid rgba(201,170,112,.45); border-radius: 14px; box-shadow: 0 18px 50px rgba(0,0,0,.4); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .snd-panel[hidden] { display: none; }

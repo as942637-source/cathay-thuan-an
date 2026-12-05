@@ -37,6 +37,15 @@ window.SOUNDTRACK = {
      through several scenes only switches once, to where the reader stops) */
   dwellMs: 700,
 
+  /* how the music starts
+     'auto' = start by itself. Browsers only allow sound after the visitor has
+              interacted with the page, so if the browser refuses at load the
+              music starts on the first click / tap / key press anywhere.
+              A visitor who switches the music off is not auto-started again
+              during the same browsing session.
+     'ask'  = show the first-visit card ("Bật âm thanh / Tắt âm thanh") instead */
+  startMode: 'auto',
+
   scenes: [
     { id: 'opening', track: 'opening', volume: 0.72, fadeIn: 2.5, fadeOut: 3, position: 'resume', transition: 'crossfade', enabled: true,
       name: { vi: 'Mở đầu', zh: '序幕' },

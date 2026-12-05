@@ -101,24 +101,21 @@ async function main() {
     await page.context().close();
   }
 
-  /* ---- 1. first visit ---- */
+  /* ---- 1. first visit (startMode 'auto') ---- */
   const page = await newPage();
   await page.goto(BASE);
-  await page.waitForSelector('.snd-intro.show', { timeout: 4000 }).catch(() => {});
+  await sleep(1500);
   let s = await state(page);
-  const introVisible = await page.isVisible('.snd-intro.show');
-  check('1. First visit: the choice card is shown', introVisible);
-  check('1. First visit: no AudioContext and no sound before a click', s.audio === 'none' && !s.playing, s);
-  const introText = await page.textContent('.snd-intro');
-  check('1. First visit (vi): "Bắt đầu trải nghiệm" / "Bật âm thanh" / "Tắt âm thanh"', /Bắt đầu trải nghiệm/.test(introText) && /Bật âm thanh/.test(introText) && /Tắt âm thanh/.test(introText));
-  await page.screenshot({ path: path.join(OUT, 'soundtrack-intro.png') });
+  check('1. First visit: no choice card (music starts by itself)', !(await page.isVisible('.snd-intro')));
+  check('1. First visit, browser blocks sound at load: nothing plays yet, control says "tap to hear music"', !s.playing && s.status === 'waiting' && /Chạm vào trang để nghe nhạc/.test(await page.textContent('.snd-btn')), { status: s.status, audio: s.audio });
+  await page.screenshot({ path: path.join(OUT, 'soundtrack-waiting.png') });
 
-  /* ---- 2. sound on ---- */
-  await page.click('.snd-choice.on');
+  /* ---- 2. first interaction anywhere starts the music ---- */
+  await page.mouse.click(700, 420);
   await sleep(1500);
   s = await state(page);
-  check('2. Sound on: audio running, opening scene playing', s.playing && s.audio === 'running' && s.engine.target === 'opening', { audio: s.audio, target: s.engine && s.engine.target, players: s.engine && s.engine.players });
-  check('2. Sound on: card closed, choice remembered for this session', !(await page.isVisible('.snd-intro')) && (await page.evaluate(() => JSON.parse(sessionStorage.getItem('cathay-soundtrack')).choice)) === 'on');
+  check('2. First click anywhere on the page: audio running, opening scene playing', s.playing && s.audio === 'running' && s.engine.target === 'opening', { audio: s.audio, target: s.engine && s.engine.target, players: s.engine && s.engine.players });
+  check('2. Started once only (no duplicate start)', s.engine.log.length === 1, s.engine.log);
 
   /* ---- 3. sad (family) → protection, scrolled slowly through the story ---- */
   await scrollToStory(page, .05);
@@ -229,7 +226,9 @@ async function main() {
   check('7. Music off: choice remembered as "off" for this session', (await page.evaluate(() => JSON.parse(sessionStorage.getItem('cathay-soundtrack')).choice)) === 'off');
   await page.reload(); await sleep(2000);
   s = await state(page);
-  check('7. After reload in the same session: no card, no sound', !(await page.isVisible('.snd-intro')) && s.audio === 'none' && !s.playing);
+  await page.mouse.click(700, 420); await sleep(1200);
+  s = await state(page);
+  check('7. After reload in the same session: switched-off music does not auto-start, even after a click', s.audio === 'none' && !s.playing && s.status === 'muted', s);
 
   /* ---- keyboard ---- */
   await page.focus('.snd-btn'); await page.keyboard.press('Enter'); await sleep(200);
@@ -242,25 +241,32 @@ async function main() {
 
   /* ---- 8. mobile: autoplay rules ---- */
   const mob = await newPage(Object.assign({}, devices['Pixel 7']));
-  await mob.goto(BASE);
-  await mob.waitForSelector('.snd-intro.show', { timeout: 4000 }).catch(() => {});
+  await mob.goto(BASE); await sleep(1200);
   await mob.evaluate(() => scrollTo(0, 400)); await sleep(800);
   s = await state(mob);
-  check('8. Mobile: scrolling alone never starts audio', s.audio === 'none' && !s.playing);
-  await mob.screenshot({ path: path.join(OUT, 'soundtrack-intro-mobile.png') });
-  await mob.tap('.snd-choice.on'); await sleep(1500);
+  check('8. Mobile: page load and scrolling alone do not play sound (browser rule)', !s.playing && s.audio !== 'running', { audio: s.audio, status: s.status });
+  await mob.tap('body', { position: { x: 200, y: 300 } }); await sleep(1500);
   s = await state(mob);
-  check('8. Mobile: a tap on "Bật âm thanh" starts the music', s.playing && s.audio === 'running', { audio: s.audio });
+  check('8. Mobile: the first tap anywhere starts the music', s.playing && s.audio === 'running', { audio: s.audio });
   const box = await mob.locator('.snd-btn').boundingBox();
   check('8. Mobile: control is a 44 px round button in the corner', box && Math.round(box.width) === 44 && box.x > 300, box);
   await mob.evaluate(() => scrollTo(0, 0)); await sleep(300);
   await mob.screenshot({ path: path.join(OUT, 'soundtrack-mobile.png') });
   await mob.context().close();
 
+  /* ---- 8b. browsers that allow autoplay: music starts at load with no interaction ---- */
+  const free = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const fp = await (await free.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+  fp.on('pageerror', e => errors.push(e.message));
+  await fp.goto(BASE); await sleep(2000);
+  s = await state(fp);
+  check('8b. Where the browser allows autoplay: music starts at load, no click needed', s.playing && s.audio === 'running' && s.engine.target === 'opening', { audio: s.audio, status: s.status });
+  await free.close();
+
   /* ---- reduced motion ---- */
   const rm = await newPage({ reducedMotion: 'reduce' });
   await rm.goto(BASE); await sleep(600);
-  await rm.click('.snd-choice.on'); await sleep(800);
+  await rm.mouse.click(700, 420); await sleep(800);
   const anim = await rm.evaluate(() => getComputedStyle(document.querySelector('.snd-btn .snd-eq i')).animationName);
   check('Reduced motion: music allowed, sound-wave icon does not animate', anim === 'none', anim);
   await rm.context().close();

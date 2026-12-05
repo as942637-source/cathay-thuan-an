@@ -660,7 +660,7 @@
       introD: 'Mỗi chương của trang có một bản nhạc riêng, đổi theo câu chuyện khi bạn cuộn. Bạn có thể tắt bất cứ lúc nào ở góc dưới bên phải.',
       on: 'Bật âm thanh', off: 'Tắt âm thanh', panel: 'Nhạc nền', now: 'Đang ở', vol: 'Âm lượng',
       turnOn: 'Bật nhạc', turnOff: 'Tắt nhạc', credits: 'Bản nhạc & bản quyền', btn: 'Nhạc nền — bật/tắt và âm lượng',
-      st: { playing: 'Đang phát', muted: 'Đã tắt nhạc', loading: 'Đang tải…', unsupported: 'Trình duyệt này không hỗ trợ âm thanh', fallback: 'Không tải được tệp nhạc — dùng bản nhạc dự phòng', resume: 'Nhấn “Bật nhạc” để tiếp tục', silent: 'Đoạn này không có nhạc', blocked: 'Trình duyệt chưa cho phát — nhấn “Bật nhạc” lần nữa' },
+      st: { playing: 'Đang phát', muted: 'Đã tắt nhạc', loading: 'Đang tải…', unsupported: 'Trình duyệt này không hỗ trợ âm thanh', fallback: 'Không tải được tệp nhạc — dùng bản nhạc dự phòng', resume: 'Nhấn “Bật nhạc” để tiếp tục', waiting: 'Chạm vào trang để nghe nhạc', silent: 'Đoạn này không có nhạc', blocked: 'Trình duyệt chưa cho phát — nhấn “Bật nhạc” lần nữa' },
       orig: 'Sáng tác gốc cho trang này · tổng hợp trực tiếp trong trình duyệt, không dùng bản ghi hay mẫu âm thanh của bên thứ ba · được dùng thương mại'
     },
     zh: {
@@ -668,7 +668,7 @@
       introD: '每一個篇章都有專屬配樂，會隨著你滑動、跟著故事轉換。可隨時在右下角關閉。',
       on: '開啟音樂', off: '靜音瀏覽', panel: '配樂', now: '目前場景', vol: '音量',
       turnOn: '開啟音樂', turnOff: '關閉音樂', credits: '曲目與授權', btn: '配樂：開關與音量',
-      st: { playing: '播放中', muted: '已靜音', loading: '載入中…', unsupported: '此瀏覽器不支援音訊', fallback: '音樂檔載入失敗，改用內建配樂', resume: '按「開啟音樂」繼續播放', silent: '此段沒有配樂', blocked: '瀏覽器尚未允許播放，請再按一次「開啟音樂」' },
+      st: { playing: '播放中', muted: '已靜音', loading: '載入中…', unsupported: '此瀏覽器不支援音訊', fallback: '音樂檔載入失敗，改用內建配樂', resume: '按「開啟音樂」繼續播放', waiting: '點一下畫面即開始播放音樂', silent: '此段沒有配樂', blocked: '瀏覽器尚未允許播放，請再按一次「開啟音樂」' },
       orig: '本站原創配樂・於瀏覽器即時合成，未使用任何第三方錄音或取樣・可商業使用'
     }
   };
@@ -706,7 +706,9 @@
     if (!ensureEngine()) { setStatus('unsupported'); return; }
     st.choice = 'on'; save();
     const go = () => {
-      if (ctx.state !== 'running') { setStatus('blocked'); return; }
+      if (st.playing || st.choice === 'off') return;           // already started by an earlier attempt / switched off meanwhile
+      if (ctx.state !== 'running') { setStatus(autoArmed ? 'waiting' : 'blocked'); return; }
+      disarm();
       st.playing = true;
       engine.setVolume(curve(st.vol), .12);
       if (!pumpTimer) pumpTimer = setInterval(() => engine.pump(), 250);
@@ -720,6 +722,7 @@
     renderPanel();
   }
   function mute(remember) {
+    disarm();
     if (remember !== false) { st.choice = 'off'; save(); }
     st.playing = false;
     if (engine) {
@@ -730,6 +733,22 @@
     setStatus('muted');
     renderPanel();
   }
+  /* auto start: try now; if the browser refuses, start on the first interaction */
+  let autoArmed = false;
+  const AUTO_EVENTS = ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'];
+  function kick(e) {
+    if (st.choice === 'off' || st.playing) { disarm(); return; }
+    if (e && e.target && e.target.closest && e.target.closest('.snd-toggle')) return;   // the panel's own switch decides
+    play();
+  }
+  function arm() {
+    if (!supported || autoArmed) return;
+    autoArmed = true;
+    AUTO_EVENTS.forEach(n => addEventListener(n, kick, true));
+    setStatus('waiting');
+    kick();
+  }
+  function disarm() { if (!autoArmed) return; autoArmed = false; AUTO_EVENTS.forEach(n => removeEventListener(n, kick, true)); }
   function nextScene(s) { const i = scenes.indexOf(s); return i >= 0 ? scenes[i + 1] : null; }
 
   /* ---------- scene changes follow the page, with a dwell time ---------- */
@@ -769,7 +788,7 @@
     btn.addEventListener('click', () => { const open = panel.hidden; panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); if (open) renderPanel(); });
     panel.addEventListener('click', e => {
       const b = e.target.closest('[data-act]'); if (!b) return;
-      if (b.dataset.act === 'toggle') st.playing ? mute() : play();
+      if (b.dataset.act === 'toggle') { if (st.playing) mute(); else { st.choice = 'on'; play(); } }
     });
     panel.addEventListener('input', e => {
       if (!e.target.matches('.snd-vol input')) return;
@@ -779,7 +798,7 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
     document.addEventListener('click', e => { if (!panel.hidden && !root.contains(e.target)) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
 
-    if (!st.choice && supported) {
+    if (CFG.startMode === 'ask' && !st.choice && supported) {
       intro = el('div', 'snd-intro');
       intro.setAttribute('role', 'dialog'); intro.setAttribute('aria-modal', 'false');
       intro.setAttribute('aria-labelledby', 'snd-intro-t'); intro.setAttribute('aria-describedby', 'snd-intro-d');
@@ -796,7 +815,9 @@
       const away = () => { if (intro && scrollY > innerHeight * 1.5) { closeIntro(); removeEventListener('scroll', away); } };
       addEventListener('scroll', away, { passive: true });
     }
-    if (st.choice === 'on') setStatus('resume'); else setStatus(supported ? 'muted' : 'unsupported');
+    if (!supported) setStatus('unsupported');
+    else if (CFG.startMode === 'auto' && st.choice !== 'off') setTimeout(arm, 0);
+    else setStatus(st.choice === 'on' ? 'resume' : 'muted');
     /* the chat assistant (when the API is running) also lives bottom-right: sit above it */
     let tries = 0;
     const chat = setInterval(() => { const c = document.getElementById('cathay-chat'); root.classList.toggle('with-chat', !!c && c.style.display !== 'none'); if (++tries > 20) clearInterval(chat); }, 500);
@@ -834,7 +855,7 @@
     if (!panel) return;
     const x = T(), s = st.active;
     btn.setAttribute('aria-label', x.btn);
-    btn.querySelector('.snd-label').textContent = s && st.playing ? L(s.name) : x.panel;
+    btn.querySelector('.snd-label').textContent = s && st.playing ? L(s.name) : st.status === 'waiting' ? x.st.waiting : x.panel;
     root.classList.toggle('is-playing', st.playing && st.status !== 'silent');
     if (panel.hidden) return;
     if (panel.dataset.lang !== window.LANG || !panel.firstChild) buildPanel();
@@ -849,6 +870,7 @@
     st.status = s;
     if (!panel) return;
     root.classList.toggle('is-loading', s === 'loading');
+    root.classList.toggle('is-waiting', s === 'waiting');
     renderPanel();
   }
 
